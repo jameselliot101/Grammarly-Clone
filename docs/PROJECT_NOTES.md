@@ -245,3 +245,25 @@ A feature is not complete merely because the UI renders. Require:
 This repository currently contains the initial product brief and planning assets. No working application, Chrome extension, backend, Claude integration, macOS accessibility integration or production deployment is represented as complete.
 
 Update this section as implementation is actually delivered and verified.
+
+
+---
+
+## 14. Deep research update — 16 December 2026
+
+Dedicated research and architecture decision documents have been added:
+- [Deep product, market and technical research](RESEARCH_REPORT.md)
+- [Architecture decision records](DECISIONS.md)
+
+Key conclusions:
+- Chrome-first is the recommended delivery sequence.
+- Use deterministic language checks plus Claude contextual reasoning.
+- Use CSS Custom Highlight API for supported rich-text ranges; input/textarea require a separate overlay/mirror strategy.
+- Use editor-specific adapters rather than assuming universal DOM compatibility.
+- Use a native Swift/AppKit helper for macOS Accessibility integration; Tauri remains the desktop shell.
+- Do not store raw API keys in Chrome extension storage.
+- LanguageTool's public HTTP API is not permitted for automated production use; evaluate self-hosting or commercial access.
+- Privacy disclosure, consent, least-privilege permissions and minimal content retention are core product requirements.
+- Plagiarism detection, AI-text detection and universal app coverage must be treated as separate future workstreams.
+
+The research report contains competitor analysis, source register, technical findings, illustrative model-cost arithmetic, proposed MVP scope, quality gates and unresolved prototype questions. These are research findings and recommendations, not implemented features.
